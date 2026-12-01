@@ -2,7 +2,9 @@
 
 ### Software Developer · Technology Consultant · Founder & Co-Lead at Twhip
 
-I build practical digital products and software systems that help organisations solve real-world problems. My work spans modern web applications, enterprise platforms, business automation, payment integrations and technology consulting.
+I design and build practical digital products that solve operational and business problems. My work spans enterprise platforms, school management systems, rental software, web applications, payment integrations and digital transformation.
+
+I enjoy taking a problem from requirements and system design through implementation, testing and deployment — with a focus on usable interfaces, maintainable code and systems that work in real operating environments.
 
 [Website](https://twhip.co.ke/) · [GitHub](https://github.com/Giddy202) · [Professional email](mailto:gk@twhip.co.ke)
 
@@ -10,14 +12,15 @@ I build practical digital products and software systems that help organisations 
 
 ## About
 
-- Software developer with a background in education and technology.
-- Founder and Co-Lead at **Twhip**.
-- Focused on enterprise software, fintech, education technology and AI-enabled products.
-- Interested in maintainable architecture, automation and solving practical business problems.
+- Software Developer and Technology Consultant.
+- Founder & Co-Lead at **Twhip**.
+- Educator by professional background, with a strong interest in technology and AI.
+- Build solutions across enterprise software, education technology, property operations and business automation.
+- Interested in the full software lifecycle: understanding requirements, designing systems, building interfaces and services, integrating APIs, testing and deployment.
 
 ## Technology Stack
 
-The languages, frameworks, databases and development tools I work with across my projects.
+The languages, frameworks, databases and tools I use across my development work.
 
 ### Languages
 
@@ -67,33 +70,131 @@ The languages, frameworks, databases and development tools I work with across my
 
 ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat&logo=php&logoColor=white)
 
-### Application & Integration Experience
+### Engineering & Integration Practices
 
-- REST API design and third-party API integrations
+- REST API development and third-party service integration
 - M-Pesa payment integration workflows
-- Authentication, role-based access control and multi-tenant application design
-- Background jobs, queues, caching and scheduled tasks
-- Containerised development and deployment workflows
+- Authentication, authorisation and role-based access control
+- Multi-tenant application design and data separation
+- Background processing, queues, caching and scheduled jobs
+- Containerised development and deployment with Docker
+- Version control, collaborative development and CI/CD workflows
 
-## Selected Work
+---
 
-A selection of products and solutions I've contributed to or helped build:
+## Selected Projects
 
-- **[Twhip](https://twhip.co.ke/)** — A software product company building digital solutions for businesses and organisations.
-- **[Twhip for Schools](https://schools.twhip.co.ke/)** — A school management platform supporting academic and administrative operations.
-- **[Jirani Agent](https://jiraniagent.co.ke/)** — A property and rental management solution.
-- **[CodeVerse A](https://codeversea.dev/)** — A digital solutions initiative focused on web, app and AI products.
-- **[Humble Homecare Services](https://www.humblehcsnj.com/)** — Website and digital presence for a homecare services provider.
-- **FKE Monitoring, Evaluation and Compliance System** — A monitoring, evaluation and compliance platform currently in development.
+### 1. Twhip — Business Software & Digital Products
 
-## Areas I'm Interested In
+**Website:** [twhip.co.ke](https://twhip.co.ke/)
+
+Twhip is a software and technology initiative focused on building digital products for businesses and organisations. The work addresses the need for practical, connected software that helps organisations manage operations, serve customers and deliver services more efficiently.
+
+The product direction spans enterprise and business management software alongside specialised digital products. The emphasis is on solving operational problems through reliable applications, thoughtful workflows, integrations and accessible user experiences.
+
+**Project focus**
+- Business and enterprise software.
+- Workflow digitisation and operational automation.
+- Web applications and connected digital services.
+- Payment and third-party service integrations.
+- Product development, system design and technical delivery.
+
+**My contribution:** Founder & Co-Lead, involved in product direction, software development and technical solution design.
+
+*The Twhip source repository is private; this profile links to the public company website rather than exposing proprietary code or internal architecture.*
+
+### 2. Twhip for Schools — School Management Platform
+
+**Website:** [schools.twhip.co.ke](https://schools.twhip.co.ke/)
+
+Twhip for Schools is a school management platform built to support the day-to-day academic, administrative and financial operations of educational institutions. It brings different school responsibilities into a coordinated digital environment, helping authorised users access the information and tools relevant to their roles.
+
+The platform supports distinct school user experiences, including administration, teaching, departmental and student-facing workflows. It also extends beyond internal management through school-facing web capabilities and document services.
+
+**Key capabilities**
+- Role-based portals for school administrators, departments, heads of department, staff, teachers and students.
+- Attendance and academic administration workflows.
+- Finance-related documents, including fee structures, invoices, statements and financial PDFs.
+- Certificate generation and public certificate verification.
+- Document access and school information services.
+- Public school websites and website content management.
+- Responsive interfaces and progressive web app capabilities.
+
+**Engineering focus:** Laravel, PHP, Blade, Tailwind CSS, Alpine.js, Vite and relational database technologies.
+
+**My contribution:** Software development, product engineering, interface implementation and system integration.
+
+*This is a separate product from the main Twhip ERP platform.*
+
+### 3. Jirani Agent — Rental Management Software
+
+**Website:** [jiraniagent.co.ke](https://jiraniagent.co.ke/)
+
+Jirani Agent is a completed, functional rental management system. It is designed to bring rental-related activities into a dedicated software application rather than relying entirely on disconnected manual processes.
+
+The project demonstrates the development of a purpose-built business application, including its user-facing web experience and supporting application components. Its public website provides an entry point to the product.
+
+**Project focus**
+- Rental and property-related management workflows.
+- A dedicated web application for rental operations.
+- Digital presentation of the product and its services.
+
+**Status:** Completed and functional.
+
+### 4. CodeVerse A — Web, App & AI Solutions
+
+**Website:** [codeversea.dev](https://codeversea.dev/)
+
+CodeVerse A is a digital solutions initiative focused on designing and developing websites, web applications, mobile applications and AI-powered products. It provides a platform for translating client and business ideas into usable digital experiences.
+
+The work combines frontend engineering, backend implementation and creative product presentation. The goal is to deliver solutions that are functional, responsive and aligned with the needs of the organisation using them.
+
+**Project focus**
+- Website design and development.
+- Web and application development.
+- AI-enabled digital solutions.
+- Frontend engineering and user experience.
+- Digital product implementation.
+
+**My contribution:** Founder and frontend developer, working with backend and creative collaborators.
+
+### 5. Humble Homecare Services — Service Business Website
+
+**Website:** [humblehcsnj.com](https://www.humblehcsnj.com/)
+
+A web project for Humble Homecare Services, a homecare services provider based in New Jersey, USA. The website establishes the organisation's digital presence and gives visitors a central place to learn about the provider and its services.
+
+The project demonstrates business-focused website development for a service organisation, with attention to presenting information clearly and making the organisation accessible to prospective clients.
+
+**Project focus**
+- Public-facing business website.
+- Clear presentation of the organisation and its services.
+- Digital presence for a US-based homecare provider.
+
+### 6. FKE Monitoring, Evaluation & Compliance System
+
+A monitoring, evaluation and compliance platform being developed for the Federation of Kenyan Employers (FKE). The system is intended to support structured tracking of strategic performance and compliance activities through defined indicators and organised reporting.
+
+The project is built around a framework of **76 strategic indicators**, giving the organisation a structured basis for monitoring progress, reviewing performance and supporting evidence-based management.
+
+**Project focus**
+- Strategic indicator tracking.
+- Monitoring and evaluation workflows.
+- Compliance monitoring.
+- Performance reporting and management visibility.
+
+**Status:** Advanced development; not presented as a completed production release.
+
+---
+
+## Areas of Interest
 
 - SaaS and enterprise application development
 - ERP and business management systems
 - Fintech and payment integrations
 - Education technology
 - AI-enabled products and workflow automation
-- Scalable application architecture
+- Scalable application architecture and DevOps
 
 ## Let's Connect
 

@@ -96,21 +96,43 @@ The languages, frameworks, databases and tools I use across my development work.
 
 **Website:** [twhip.co.ke](https://twhip.co.ke/)
 
-Twhip is a software and technology initiative focused on building digital products for businesses and organisations. The work addresses the need for practical, connected software that helps organisations manage operations, serve customers and deliver services more efficiently.
+Twhip is a business software ecosystem developed by TWHIP 360 PARTNERS LIMITED. It brings together specialised applications for business operations, commerce, payments, communications, connectivity, workforce management and digital services. The products are designed to address distinct operational needs while sharing a common product ecosystem.
 
-The product direction spans enterprise and business management software alongside specialised digital products. The emphasis is on solving operational problems through reliable applications, thoughtful workflows, integrations and accessible user experiences.
+#### Twhip application suite
 
-**Project focus**
-- Business and enterprise software.
-- Workflow digitisation and operational automation.
-- Web applications and connected digital services.
-- Payment and third-party service integrations.
-- Product development, system design and technical delivery.
+| Application | What it does |
+|---|---|
+| **Twhip Commerce** | E-commerce and commerce operations, including product catalogues, inventory, carts, orders and checkout. |
+| **Twhip Mail** | Business email and organisational communication. |
+| **Twhip Pay** | Payment infrastructure and integrations, including M-Pesa payment workflows. |
+| **Twhip Sites** | Website creation, hosting, deployment and publishing. |
+| **Twhip ISPs** | Internet service provider operations, including MikroTik-focused connectivity and subscriber management. |
+| **Twhip Sap** | WhatsApp business messaging and communication workflows through a third-party integration. |
+| **Twhip HRMS** | Human resource and workforce administration. |
+| **Twhip Learn** | Learning and education-focused digital services. |
+| **Twhip M&E** | Monitoring, evaluation, reporting and compliance workflows. |
+| **Twhip Chama** | Digital tools for chama and group financial management. |
+| **Twhip POS** | Point-of-sale operations for businesses, designed around practical retail workflows. |
 
-**My contribution:** Founder & Co-Lead, involved in product direction, software development and technical solution design.
+#### Other Twhip products
 
-*The Twhip source repository is private; this profile links to the public company website rather than exposing proprietary code or internal architecture.*
+- **[Twhip for Schools](https://schools.twhip.co.ke/)** — a dedicated school management platform for academic, administrative and school operations.
+- **[Twhip for Estates](https://estates.twhip.co.ke/)** — a property and estate management product, formerly known as Jirani Agent.
 
+#### Engineering and product focus
+
+- Multi-product business software and SaaS platforms.
+- Commerce, payments and third-party API integrations.
+- Business communication and workflow automation.
+- Website publishing, hosting and deployment infrastructure.
+- ISP and network operations software.
+- Education, property and organisational management systems.
+- Application architecture, backend and frontend engineering, testing and deployment.
+
+**My contribution:** Founder & Co-Lead, involved in product direction, architecture, software development, integrations and technical delivery across the Twhip ecosystem.
+
+*The Twhip application suite and its underlying source repositories are not all public. Product names and descriptions above identify the applications in the Twhip ecosystem; they do not imply that every application is currently generally available.*
+ 
 ### 2. Twhip for Schools — School Management Platform
 
 **Website:** [schools.twhip.co.ke](https://schools.twhip.co.ke/)

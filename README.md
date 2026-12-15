@@ -96,84 +96,112 @@ The languages, frameworks, databases and tools I use across my development work.
 
 **Website:** [twhip.co.ke](https://twhip.co.ke/)
 
-Twhip is a business software ecosystem developed by TWHIP 360 PARTNERS LIMITED. It brings together specialised applications for business operations, commerce, payments, communications, connectivity, workforce management and digital services. The products are designed to address distinct operational needs while sharing a common product ecosystem.
+Twhip is a business software ecosystem developed by TWHIP 360 PARTNERS LIMITED. Its products cover commerce, communications, payments, website publishing, ISP operations, workforce administration, learning, monitoring and evaluation, group finance and retail operations.
+
+**Repository architecture:** The 11 core products are registered in the shared Twhip platform repository rather than maintained as 11 independent repositories. The main platform is a Laravel monolith with product-specific modules and a shared application foundation. The stack shown under each product below is therefore the verified shared platform stack, not a claim that every product has a separate codebase.
+
+**Shared platform stack**
+- **Backend:** PHP 8.4; Laravel 13.
+- **Frontend:** Laravel Blade, Tailwind CSS 4.3, Vite 7.
+- **Database:** PostgreSQL, with a platform schema and tenant-schema architecture.
+- **Cache, sessions and queues:** Redis is configured for these services.
+- **Authentication and security:** Laravel Fortify and passkey support; tenant-aware access and permissions.
+- **Testing and quality:** PHPUnit 12, Laravel Pint and project-specific architecture/governance checks.
+- **Infrastructure:** Docker-based service components and Linux deployment.
 
 #### Twhip applications
 
 ##### Twhip Commerce
-**Website:** [commerce.twhip.co.ke](https://commerce.twhip.co.ke/)
+**Website:** [shop.twhip.co.ke](https://shop.twhip.co.ke/)
 
-A commerce management application for businesses selling products online. It manages product catalogues, inventory, shopping carts, orders and checkout, with a dedicated commerce engine that can serve storefronts and connected applications.
+Commerce capabilities for businesses selling online: storefronts, product catalogues, customer carts, order management and checkout. It is designed to connect commerce workflows with shared product, contact and payment capabilities.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for caching, sessions and queues.
 
 ##### Twhip Mail
 **Website:** [mail.twhip.co.ke](https://mail.twhip.co.ke/)
 
-Business email and communication services for organisations. It provides a branded email environment for professional correspondence and organisational communication.
+Business email hosting and webmail, including mailbox administration, custom-domain email and developer email-delivery services. The mail service integrates with the Stalwart mail server.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Stalwart provides the mail-server layer, with Redis configured for platform services.
 
 ##### Twhip Pay
 **Website:** [pay.twhip.co.ke](https://pay.twhip.co.ke/)
 
-A payment integration platform that connects applications and businesses to payment services, including M-Pesa Daraja. It provides reusable payment capabilities and developer integration resources so products can initiate and manage payment workflows without each building its own payment integration.
+A merchant payment platform for payment onboarding and processing workflows. Its product scope includes merchant accounts, checkout sessions, API keys, hosted payment links, transactions, refunds, webhooks and payout tracking, with M-Pesa Daraja integration work.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 ##### Twhip Sites
 **Website:** [sites.twhip.co.ke](https://sites.twhip.co.ke/)
 
-A website creation, hosting and publishing platform. It supports building and managing web pages, connecting domains, and publishing websites through Twhip's hosting and deployment infrastructure.
+A website builder and content-management product for creating and publishing multi-page websites, managing content and lead-capture forms, and connecting domains through Twhip's publishing infrastructure.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 ##### Twhip ISPs
 **Website:** [isp.twhip.co.ke](https://isp.twhip.co.ke/)
 
-An operations platform for internet service providers, designed with MikroTik-focused network management. It supports subscriber administration and internet service workflows for prepaid and postpaid customers, alongside ISP operational processes.
+An ISP management and network-operations product focused on MikroTik-first router orchestration, RADIUS, QoS and bandwidth enforcement, subscriber management, connectivity services and ISP billing workflows.
+
+**Codebase stack:** Dedicated ISP application package in the Twhip repository — PHP 8.3+, Laravel 13 and PHPUnit 12, integrated with the shared Twhip platform repository.
 
 ##### Twhip Sap
 **Website:** [sap.twhip.co.ke](https://sap.twhip.co.ke/)
 
-A business messaging application for WhatsApp-based customer communication. It connects businesses to messaging capabilities through a third-party provider and supports integrating messaging workflows into business operations.
+Business WhatsApp messaging through a third-party WhatsApp service provider. The product is intended for message templates, automated interactive replies, webhook notifications and customer communication workflows.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; WhatsApp connectivity is provided through a third-party service integration.
 
 ##### Twhip HRMS
 **Website:** [hrms.twhip.co.ke](https://hrms.twhip.co.ke/)
 
-A human resource management application for organising employee information and workplace administration. It is intended to centralise HR records, staff processes and workforce-related workflows.
+Human-resource management covering employee lifecycle administration, leave workflows, attendance and Kenyan statutory payroll processes.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 ##### Twhip Learn
 **Website:** [learn.twhip.co.ke](https://learn.twhip.co.ke/)
 
-A digital learning application for delivering and managing learning experiences. It forms part of Twhip's education and knowledge-services offering.
+A learning-management product for course creation, structured curriculum and lessons, learner quizzes, course progress and certifications.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 ##### Twhip M&E
 **Website:** [me.twhip.co.ke](https://me.twhip.co.ke/)
 
-A monitoring and evaluation application for tracking programmes, performance indicators and organisational outcomes. It supports structured data collection, progress monitoring, reporting and compliance-related workflows.
+Monitoring and evaluation for strategic plans, results frameworks, key indicators, compliance audits and organisational performance tracking.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 ##### Twhip Chama
 **Website:** [chama.twhip.co.ke](https://chama.twhip.co.ke/)
 
-A digital management application for chamas and member-based groups. It supports group administration, member coordination and the organisation of group financial activities and records.
+Digital management for chamas and member-based groups, including merry-go-round cycles, table-banking contributions, member welfare funds and micro-loan repayment workflows.
+
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 ##### Twhip POS
 **Website:** [pos.twhip.co.ke](https://pos.twhip.co.ke/)
 
-A point-of-sale application for retail shops and small businesses. It is designed for use on Android phones and tablets, supporting sales and checkout workflows, product handling and digital receipts, with optional peripherals such as barcode scanners and receipt printers.
+A point-of-sale product for retail checkout, cashier shifts, balancing, receipts, returns and offline-capable sales workflows, with mobile-first use and optional retail peripherals.
 
-#### Other Twhip products
-
-- **[Twhip for Schools](https://schools.twhip.co.ke/)** — a dedicated school management platform for academic, administrative and school operations.
-- **[Twhip for Estates](https://estates.twhip.co.ke/)** — a property and estate management product, formerly known as Jirani Agent.
+**Codebase stack:** Shared Twhip platform — PHP 8.4, Laravel 13, Blade, Tailwind CSS 4.3, Vite 7 and PostgreSQL; Redis is configured for platform services.
 
 #### Engineering and product focus
 
-- Multi-product business software and SaaS platforms.
-- Commerce, payments and third-party API integrations.
-- Business communication and workflow automation.
-- Website publishing, hosting and deployment infrastructure.
-- ISP and network operations software.
-- Education, property and organisational management systems.
-- Application architecture, backend and frontend engineering, testing and deployment.
+- Multi-product SaaS and multi-tenant application architecture.
+- Commerce, payment and third-party API integrations.
+- Business email and messaging infrastructure.
+- Website publishing and domain management.
+- ISP network operations and subscriber services.
+- Education, workforce, group-finance and monitoring workflows.
+- Automated testing, architecture governance and deployment.
 
 **My contribution:** Founder & Co-Lead, involved in product direction, architecture, software development, integrations and technical delivery across the Twhip ecosystem.
 
-*The Twhip application suite and its underlying source repositories are not all public. Product names and descriptions above identify the applications in the Twhip ecosystem; they do not imply that every application is currently generally available.*
- 
+*The product catalogue and product domains are represented in the platform repository. Individual product capabilities have different implementation maturity; the shared framework stack should not be read as a statement that every listed feature is complete or generally available.*
+
 ### 2. Twhip for Schools — School Management Platform
 
 **Website:** [schools.twhip.co.ke](https://schools.twhip.co.ke/)
@@ -191,7 +219,7 @@ The platform supports distinct school user experiences, including administration
 - Public school websites and website content management.
 - Responsive interfaces and progressive web app capabilities.
 
-**Engineering focus:** Laravel, PHP, Blade, Tailwind CSS, Alpine.js, Vite and relational database technologies.
+**Technology stack (verified from repository configuration):** PHP 8.2+, Laravel 12, Blade, Tailwind CSS 4, Alpine.js 3, Hotwire Turbo 8, Vite 7 and Quill 2. Backend packages include DomPDF, PhpSpreadsheet and QR-code generation. Database configuration supports SQLite, MySQL/MariaDB and PostgreSQL; the active production database is environment-configured.
 
 **My contribution:** Software development, product engineering, interface implementation and system integration.
 
@@ -210,6 +238,12 @@ The product has its own web application and API deployment, with the public fron
 - A dedicated web application for estate stakeholders.
 - Product development and deployment within the Twhip ecosystem.
 
+**Technology stack (verified from repository configuration):**
+- **Frontend:** React 18, TypeScript, Vite 8, Tailwind CSS 3, React Router 7, TanStack Query, Zustand and PWA tooling.
+- **Backend:** Node.js, TypeScript and Express 4.
+- **Data and background jobs:** PostgreSQL (`pg`), Redis and BullMQ; Supabase client integration is also present in the backend dependencies.
+- **Operations and observability:** Docker/deployment configuration, Sentry and OpenTelemetry instrumentation.
+
 **Product identity:** Twhip for Estates (formerly Jirani Agent).
 
 ### 4. Humble Homecare Services — Service Business Website
@@ -219,6 +253,8 @@ The product has its own web application and API deployment, with the public fron
 A web project for Humble Homecare Services, a homecare services provider based in New Jersey, USA. The website establishes the organisation's digital presence and gives visitors a central place to learn about the provider and its services.
 
 The project demonstrates business-focused website development for a service organisation, with attention to presenting information clearly and making the organisation accessible to prospective clients.
+
+**Technology stack:** Not listed because the corresponding source repository and build configuration are not available in the connected GitHub repositories; no stack has been guessed.
 
 **Project focus**
 - Public-facing business website.
@@ -236,6 +272,8 @@ The project is built around a framework of **76 strategic indicators**, giving t
 - Monitoring and evaluation workflows.
 - Compliance monitoring.
 - Performance reporting and management visibility.
+
+**Technology stack:** Not listed because the FKE project repository/build configuration is not available in the connected GitHub repositories; no stack has been guessed.
 
 **Status:** Advanced development; not presented as a completed production release.
 

@@ -149,24 +149,7 @@ The product has its own web application and API deployment, with the public fron
 
 **Product identity:** Twhip for Estates (formerly Jirani Agent).
 
-### 4. CodeVerse A — Web, App & AI Solutions
-
-**Website:** [codeversea.dev](https://codeversea.dev/)
-
-CodeVerse A is a digital solutions initiative focused on designing and developing websites, web applications, mobile applications and AI-powered products. It provides a platform for translating client and business ideas into usable digital experiences.
-
-The work combines frontend engineering, backend implementation and creative product presentation. The goal is to deliver solutions that are functional, responsive and aligned with the needs of the organisation using them.
-
-**Project focus**
-- Website design and development.
-- Web and application development.
-- AI-enabled digital solutions.
-- Frontend engineering and user experience.
-- Digital product implementation.
-
-**My contribution:** Founder and frontend developer, working with backend and creative collaborators.
-
-### 5. Humble Homecare Services — Service Business Website
+### 4. Humble Homecare Services — Service Business Website
 
 **Website:** [humblehcsnj.com](https://www.humblehcsnj.com/)
 
@@ -179,7 +162,7 @@ The project demonstrates business-focused website development for a service orga
 - Clear presentation of the organisation and its services.
 - Digital presence for a US-based homecare provider.
 
-### 6. FKE Monitoring, Evaluation & Compliance System
+### 5. FKE Monitoring, Evaluation & Compliance System
 
 A monitoring, evaluation and compliance platform being developed for the Federation of Kenyan Employers (FKE). The system is intended to support structured tracking of strategic performance and compliance activities through defined indicators and organised reporting.
 

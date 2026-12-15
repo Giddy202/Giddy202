@@ -134,20 +134,20 @@ The platform supports distinct school user experiences, including administration
 
 *This is a separate product from the main Twhip ERP platform.*
 
-### 3. Jirani Agent — Rental Management Software
+### 3. Twhip for Estates — Property & Estate Management
 
-**Website:** [jiraniagent.co.ke](https://jiraniagent.co.ke/)
+**Website:** [estates.twhip.co.ke](https://estates.twhip.co.ke/)
 
-Jirani Agent is a completed, functional rental management system. It is designed to bring rental-related activities into a dedicated software application rather than relying entirely on disconnected manual processes.
+Twhip for Estates is a property and estate management product within the Twhip ecosystem. It is the rebranded evolution of the former **Jirani Agent** project.
 
-The project demonstrates the development of a purpose-built business application, including its user-facing web experience and supporting application components. Its public website provides an entry point to the product.
+The product has its own web application and API deployment, with the public frontend available at the live website above.
 
 **Project focus**
-- Rental and property-related management workflows.
-- A dedicated web application for rental operations.
-- Digital presentation of the product and its services.
+- Property and estate management workflows.
+- A dedicated web application for estate stakeholders.
+- Product development and deployment within the Twhip ecosystem.
 
-**Status:** Completed and functional.
+**Product identity:** Twhip for Estates (formerly Jirani Agent).
 
 ### 4. CodeVerse A — Web, App & AI Solutions
 

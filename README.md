@@ -98,40 +98,62 @@ The languages, frameworks, databases and tools I use across my development work.
 
 Twhip is a business software ecosystem developed by TWHIP 360 PARTNERS LIMITED. It brings together specialised applications for business operations, commerce, payments, communications, connectivity, workforce management and digital services. The products are designed to address distinct operational needs while sharing a common product ecosystem.
 
-#### Twhip application subdomains
+#### Twhip applications
 
 ##### Twhip Commerce
-[commerce.twhip.co.ke](https://commerce.twhip.co.ke/)
+**Website:** [commerce.twhip.co.ke](https://commerce.twhip.co.ke/)
+
+A commerce management application for businesses selling products online. It manages product catalogues, inventory, shopping carts, orders and checkout, with a dedicated commerce engine that can serve storefronts and connected applications.
 
 ##### Twhip Mail
-[mail.twhip.co.ke](https://mail.twhip.co.ke/)
+**Website:** [mail.twhip.co.ke](https://mail.twhip.co.ke/)
+
+Business email and communication services for organisations. It provides a branded email environment for professional correspondence and organisational communication.
 
 ##### Twhip Pay
-[pay.twhip.co.ke](https://pay.twhip.co.ke/)
+**Website:** [pay.twhip.co.ke](https://pay.twhip.co.ke/)
+
+A payment integration platform that connects applications and businesses to payment services, including M-Pesa Daraja. It provides reusable payment capabilities and developer integration resources so products can initiate and manage payment workflows without each building its own payment integration.
 
 ##### Twhip Sites
-[sites.twhip.co.ke](https://sites.twhip.co.ke/)
+**Website:** [sites.twhip.co.ke](https://sites.twhip.co.ke/)
+
+A website creation, hosting and publishing platform. It supports building and managing web pages, connecting domains, and publishing websites through Twhip's hosting and deployment infrastructure.
 
 ##### Twhip ISPs
-[isp.twhip.co.ke](https://isp.twhip.co.ke/)
+**Website:** [isp.twhip.co.ke](https://isp.twhip.co.ke/)
+
+An operations platform for internet service providers, designed with MikroTik-focused network management. It supports subscriber administration and internet service workflows for prepaid and postpaid customers, alongside ISP operational processes.
 
 ##### Twhip Sap
-[sap.twhip.co.ke](https://sap.twhip.co.ke/)
+**Website:** [sap.twhip.co.ke](https://sap.twhip.co.ke/)
+
+A business messaging application for WhatsApp-based customer communication. It connects businesses to messaging capabilities through a third-party provider and supports integrating messaging workflows into business operations.
 
 ##### Twhip HRMS
-[hrms.twhip.co.ke](https://hrms.twhip.co.ke/)
+**Website:** [hrms.twhip.co.ke](https://hrms.twhip.co.ke/)
+
+A human resource management application for organising employee information and workplace administration. It is intended to centralise HR records, staff processes and workforce-related workflows.
 
 ##### Twhip Learn
-[learn.twhip.co.ke](https://learn.twhip.co.ke/)
+**Website:** [learn.twhip.co.ke](https://learn.twhip.co.ke/)
+
+A digital learning application for delivering and managing learning experiences. It forms part of Twhip's education and knowledge-services offering.
 
 ##### Twhip M&E
-[me.twhip.co.ke](https://me.twhip.co.ke/)
+**Website:** [me.twhip.co.ke](https://me.twhip.co.ke/)
+
+A monitoring and evaluation application for tracking programmes, performance indicators and organisational outcomes. It supports structured data collection, progress monitoring, reporting and compliance-related workflows.
 
 ##### Twhip Chama
-[chama.twhip.co.ke](https://chama.twhip.co.ke/)
+**Website:** [chama.twhip.co.ke](https://chama.twhip.co.ke/)
+
+A digital management application for chamas and member-based groups. It supports group administration, member coordination and the organisation of group financial activities and records.
 
 ##### Twhip POS
-[pos.twhip.co.ke](https://pos.twhip.co.ke/)
+**Website:** [pos.twhip.co.ke](https://pos.twhip.co.ke/)
+
+A point-of-sale application for retail shops and small businesses. It is designed for use on Android phones and tablets, supporting sales and checkout workflows, product handling and digital receipts, with optional peripherals such as barcode scanners and receipt printers.
 
 #### Other Twhip products
 

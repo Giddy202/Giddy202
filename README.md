@@ -98,21 +98,40 @@ The languages, frameworks, databases and tools I use across my development work.
 
 Twhip is a business software ecosystem developed by TWHIP 360 PARTNERS LIMITED. It brings together specialised applications for business operations, commerce, payments, communications, connectivity, workforce management and digital services. The products are designed to address distinct operational needs while sharing a common product ecosystem.
 
-#### Twhip application suite
+#### Twhip application subdomains
 
-| Application | What it does |
-|---|---|
-| **Twhip Commerce** | E-commerce and commerce operations, including product catalogues, inventory, carts, orders and checkout. |
-| **Twhip Mail** | Business email and organisational communication. |
-| **Twhip Pay** | Payment infrastructure and integrations, including M-Pesa payment workflows. |
-| **Twhip Sites** | Website creation, hosting, deployment and publishing. |
-| **Twhip ISPs** | Internet service provider operations, including MikroTik-focused connectivity and subscriber management. |
-| **Twhip Sap** | WhatsApp business messaging and communication workflows through a third-party integration. |
-| **Twhip HRMS** | Human resource and workforce administration. |
-| **Twhip Learn** | Learning and education-focused digital services. |
-| **Twhip M&E** | Monitoring, evaluation, reporting and compliance workflows. |
-| **Twhip Chama** | Digital tools for chama and group financial management. |
-| **Twhip POS** | Point-of-sale operations for businesses, designed around practical retail workflows. |
+##### Twhip Commerce
+[commerce.twhip.co.ke](https://commerce.twhip.co.ke/)
+
+##### Twhip Mail
+[mail.twhip.co.ke](https://mail.twhip.co.ke/)
+
+##### Twhip Pay
+[pay.twhip.co.ke](https://pay.twhip.co.ke/)
+
+##### Twhip Sites
+[sites.twhip.co.ke](https://sites.twhip.co.ke/)
+
+##### Twhip ISPs
+[isp.twhip.co.ke](https://isp.twhip.co.ke/)
+
+##### Twhip Sap
+[sap.twhip.co.ke](https://sap.twhip.co.ke/)
+
+##### Twhip HRMS
+[hrms.twhip.co.ke](https://hrms.twhip.co.ke/)
+
+##### Twhip Learn
+[learn.twhip.co.ke](https://learn.twhip.co.ke/)
+
+##### Twhip M&E
+[me.twhip.co.ke](https://me.twhip.co.ke/)
+
+##### Twhip Chama
+[chama.twhip.co.ke](https://chama.twhip.co.ke/)
+
+##### Twhip POS
+[pos.twhip.co.ke](https://pos.twhip.co.ke/)
 
 #### Other Twhip products
 

@@ -6,7 +6,13 @@ I design and build practical digital products that solve operational and busines
 
 I enjoy taking a problem from requirements and system design through implementation, testing and deployment — with a focus on usable interfaces, maintainable code and systems that work in real operating environments.
 
-[Website](https://twhip.co.ke/) · [GitHub](https://github.com/Giddy202) · [Professional email](mailto:gk@twhip.co.ke)
+**Contact & Links**
+
+- **Phone:** [+254 799 335 245](tel:+254799335245)
+- **Professional email:** [gk@twhip.co.ke](mailto:gk@twhip.co.ke)
+- **Email:** [kiprutogideon@gmail.com](mailto:kiprutogideon@gmail.com)
+- **Website:** [twhip.co.ke](https://twhip.co.ke/)
+- **GitHub:** [github.com/Giddy202](https://github.com/Giddy202)
 
 ---
 

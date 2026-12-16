@@ -279,6 +279,32 @@ The project is built around a framework of **76 strategic indicators**, giving t
 
 ---
 
+### 6. Imeldahwear — Fashion & Lifestyle E-commerce Store
+
+**Website:** [imeldahwear.co.ke](https://imeldahwear.co.ke/)  
+**Repository:** [Giddy202/imeldahwear-ke](https://github.com/Giddy202/imeldahwear-ke)
+
+An e-commerce website for Imeldahwear, an online retail brand offering fashion and lifestyle products. The platform provides a digital storefront for presenting products and supporting the customer shopping journey, with payment and order-related integrations represented in the project codebase.
+
+**Project focus**
+- Online product catalogue and storefront experience.
+- Customer-facing shopping and product discovery.
+- E-commerce workflows and payment integration support.
+- Responsive web experience for customers.
+
+**Technology stack (verified from repository configuration):**
+- **Application:** React 19, TypeScript 5.8 and TanStack Start.
+- **Routing and data:** TanStack Router and TanStack Query.
+- **Frontend tooling:** Vite 7, Tailwind CSS 4 and Radix UI.
+- **Forms and validation:** React Hook Form and Zod.
+- **Backend/data integration:** Supabase JavaScript client and PostgreSQL driver.
+- **Supporting libraries:** Recharts, React QR Code, jsPDF and Lucide React.
+- **Build and quality tools:** Bun/npm lockfiles, ESLint and Prettier.
+
+**My contribution:** Software development and implementation of the e-commerce application, integrations and customer-facing experience.
+
+---
+
 ## Areas of Interest
 
 - SaaS and enterprise application development

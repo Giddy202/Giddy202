@@ -305,6 +305,70 @@ An e-commerce website for Imeldahwear, an online retail brand offering fashion a
 
 ---
 
+### 7. FarmIQ — Farm Management Application
+
+**Repository:** [Giddy202/FarmIQ](https://github.com/Giddy202/FarmIQ)
+
+FarmIQ is a farm-focused software project intended to bring farming operations into a digital application. The repository contains a Laravel application foundation; its project README is still the default Laravel documentation, so detailed modules and implemented farm workflows are not claimed here.
+
+**Technology stack (verified from repository configuration):**
+- **Backend:** PHP 8.2+ and Laravel 12.
+- **API authentication:** Laravel Sanctum.
+- **Frontend/build tooling:** Laravel's Vite-based frontend build setup.
+- **Testing:** PHPUnit 11.
+
+**My contribution:** Application development and project implementation.
+
+### 8. BigG's Laundromat — Laundry & Cleaning Services Platform
+
+**Repositories:**
+- [BigG-s-Laundromat](https://github.com/Giddy202/BigG-s-Laundromat) — initial laundry service management system.
+- [BigG-s-Laundromat-001](https://github.com/Giddy202/BigG-s-Laundromat-001) — customer-facing website and service catalogue.
+- [BigG-s-Laundromat-Runda](https://github.com/Giddy202/BigG-s-Laundromat-Runda) — Runda-branded website and modernised application.
+
+A digital platform for a laundry and cleaning services business offering laundry, dry cleaning, upholstery cleaning, hotel and office services, and auto detailing. The project work covers the public service website as well as customer booking and operational management concepts, including order tracking, staff assignment and customer notifications.
+
+**Technology stack (verified across the repositories):**
+- **Frontend:** HTML5, CSS3, JavaScript ES modules and Bootstrap 5.
+- **Modern build tooling:** Vite.
+- **Backend/API:** PHP in the earlier application; Node.js and Express in the Runda project's notification backend.
+- **Services and data:** Firebase Authentication, Firestore, Firebase Hosting/Storage and Firebase Admin SDK.
+- **Earlier database implementation:** MySQL.
+
+**My contribution:** Website and application development, customer-facing service experience and supporting backend integrations.
+
+### 9. HIDA — Humanitarian and Integrated Development Alliance
+
+**Repository:** [Giddy202/HIDA](https://github.com/Giddy202/HIDA)
+
+A public-facing website for the Humanitarian and Integrated Development Alliance, a community-rooted organisation working across emergency response and sustainable development in South Sudan. The site presents the organisation's background, development priorities, programme approach, governance, target communities and partnership opportunities.
+
+**Technology stack (verified from repository configuration):**
+- **Application:** React 19 and TypeScript.
+- **Build tooling:** Vite 8.
+- **Styling:** Tailwind CSS 3 with a custom design system.
+- **UI:** Lucide React, custom layouts, animations and responsive components.
+
+**My contribution:** Website design and development, frontend implementation and presentation of organisational information.
+
+### 10. WDGA — Regional Community & Development Platform
+
+**Repository:** [Giddy202/WDGA](https://github.com/Giddy202/WDGA)
+
+A regional organisation platform with public-facing information and administration tools. The application supports separate Kenya and USA regional experiences, programme information, family resources, news, events, galleries, donations and online applications. Its administration area includes management of families and members, cohorts and students, sponsors, regional content, newsletters, resources and website pages.
+
+**Technology stack (verified from repository configuration):**
+- **Backend:** PHP 8.3+ and Laravel 13.
+- **Frontend:** Blade, Alpine.js and Tailwind CSS tooling.
+- **Database and application services:** Laravel's database and authentication facilities.
+- **Media and content:** Spatie Media Library, Intervention Image and Browsershot.
+- **Access control:** Spatie Laravel Permission.
+- **Build tooling:** Vite 8.
+
+**My contribution:** Application engineering, backend and frontend implementation, content-management workflows and regional platform functionality.
+
+---
+
 ## Areas of Interest
 
 - SaaS and enterprise application development
